@@ -22,7 +22,10 @@ failure (vs Deep OC-SORT), clip 4 ID switches seq 199 + 318. Later (same day): s
 Demo shortlist (episodes = detector misses merged within 1 s, scored by baselines losing the ID; sheets results/qual_cases/cand_*.png):
 A 401 gt28 f43872-44225 11 s white-out (all 4 baselines + no-mask lose) · B 311 gt1 f1243-1661 15 s behind machine (all lose)
 · C 199 gt343 f4258-4371 lamp sweep, predicted box shown · D 130 gt1038 f564-673 · E 199 gt338 f3727-3863 ·
-fails F 401 gt9 f9161-9631 (Deep OC-SORT keeps) · G 167 gt1 dark corridor. Old note: GIF prototype of clip 1 (frames via scripts/36,
+fails F 401 gt9 f9161-9631 (Deep OC-SORT keeps) · G 167 gt1 dark corridor. DONE same day: demo slides demoA (401 white-out, 3 panels incl. no-mask), demoC (199 lamp sweep vs TrackTrack), demoF
+(401 gt9 failure vs Deep OC-SORT) as MP4 in the deck + GIFs for Canva; files and scripts in results/demo_clips/ (make_clip.py,
+clips.json; green = first ID in clip). AP50 chart kept with both lines (user preferred it). Main table: best per column bold
+(div grid .gt/.gr/.gc). Old note: GIF prototype of clip 1 (frames via scripts/36,
 boxes in results/, renderer scripts/37) once the user approves. Page totals in the team deck are inconsistent; final
 renumber pass needed.
 
