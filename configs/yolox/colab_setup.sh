@@ -1,5 +1,10 @@
 #!/bin/bash
-# Colab VM setup for the YOLOX fine-tune (see configs/yolox/README.md). Idempotent.
+# Colab VM setup for the YOLOX fine-tune (see configs/yolox/README.md). Idempotent. It does 4 things:
+#   1. clone ByteTrack (its YOLOX fork, pinned commit): its tools/train.py does the training (copy: configs/yolox/train.py)
+#   2. install the few missing pip packages
+#   3. patch 3 lines of ByteTrack: save every epoch's checkpoint, score AP with pycocotools, skip the tracking evaluator
+#   4. download the init weight (TrackTrack YOLOX-X, MOT20)
+# Then: data = scripts/25_build_yolox_glaremot.py, training = train.py + yolox_x_glaremot2_half.py (our config).
 set -e
 cd /content
 [ -d ByteTrack ] || git clone -q https://github.com/ifzhang/ByteTrack.git
