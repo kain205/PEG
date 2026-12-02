@@ -2,6 +2,23 @@
 
 Asked by Minh (team chat): retrain the detector as YOLOX-X, fine-tuned from a crowd-pretrained MOT weight.
 
+## Train in 3 steps (the short version)
+Training is plain ByteTrack `tools/train.py` with our exp file. Nothing else is needed:
+```bash
+# 1. code + init weight (ByteTrack's YOLOX fork, pinned; TrackTrack MOT20 YOLOX-X)
+bash configs/yolox/colab_setup.sh                 # clones ByteTrack to /content/ByteTrack, downloads pretrained/*.pth.tar
+# 2. data: GlareMOT2 train split -> COCO json (first half train, second half val, 2.5 fps, glare frames dropped)
+python scripts/25_build_yolox_glaremot.py --out /content/yx --workers 16
+# 3. train (20 epochs, last 5 without mosaic; AP on val every epoch)
+cd /content/ByteTrack && PYTHONPATH=. python tools/train.py \
+    -f /content/PEG/configs/yolox/yolox_x_glaremot2_half.py -d 1 -b 16 --fp16 -o -c pretrained/tracktrack_mot20.pth.tar
+```
+Then pick the epoch with the best AP50 on `val_half_nomrm` (val without the long S4 video; `colab_run.sh` scores every
+epoch). Data path: env `YX_DATA` (default `/content/yx`). Our pick: epoch 15.
+
+The other scripts here are only for Colab (keep the VM alive, pull checkpoints, Drive token, detection cache):
+`colab_all.sh` runs steps 1-3 plus the selection and the cache in one go.
+
 ## Recipe and the decisions behind it
 | Item | Choice | Why |
 |---|---|---|
