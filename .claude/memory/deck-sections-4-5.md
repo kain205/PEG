@@ -45,3 +45,9 @@ Keeps IDs Longer" with DetA vs AssA only (62.76 vs 62.66 TrackTrack; 64.08 vs 59
 "without glare mask" on slides (Q&A only); AssPr not on slides, so the lamp slide no longer cites it; errors slide = bar +
 one glare line (guesses card dropped to Q&A). Detector AP50 chart: one line only (val without S4). User wants Q&A that is
 paranoid about what is visible on each slide; scripts general, deeper numbers only when asked.
+2026-12-03 later: section 5 trimmed by the user (Glare Check and Misses-at-Detector slides dropped; failures titled
+"Failure 1/2/3"). Failure 2 = seq 401 ID 19 under a ceiling lamp, no worker, kept 81 s (cam clock 10:01:25-10:02:46).
+Failure 3 caveat: tuned Deep OC-SORT max_age 180 vs Ex-Sort 120, so it keeps the ID by longer retention, not proven ReID.
+Limitations (user's final): Identity / Lighting / Speed / Generality, future work phrased as directions.
+New demo videos (Ex-Sort vs DIP side by side, live "ID changes" counter): seq 130 whole (0 vs 2, TrackTrack also loses
+the 5 s glare gap) and seq 127 whole (0 vs 5); renderer scratchpad fail/demo.py, frames in results/qual_frames.
