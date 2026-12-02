@@ -14,5 +14,5 @@
 - [ExSORT emission finding](exsort-emission-finding.md) — 2026-11-18: FP = coast-box emission; val-chosen tau<=3 gives test HOTA 62.49 / MOTA 77.70 / FP 5603
 - [Baselines tuned on val](baselines-tuned-on-val.md) — 2026-11-26: 8 baselines tuned like Ex-Sort; Ex-Sort on par on S1–S3, ahead only on S5; S5 glare gain ≈ 1 long ID
 - [Gap analysis + video evidence](gap-analysis-video-evidence.md) — 2026-11-28: ID kept after detector gaps, HOTA parts, case strips for the deck
-- [Defense script style](defense-script-style.md) — academic but easy, bridges between slides, explain dense slides, short otherwise
+- [Defense script style](defense-script-style.md) — academic but easy, bridges, short; Q&A prep = paranoid questions tied to what is visible on each slide, one slide at a time
 - [Deck sections 4–5–7](deck-sections-4-5.md) — working deck link, section 5 numbers-only + cases moved to Demo clips, Q&A facts, caveats

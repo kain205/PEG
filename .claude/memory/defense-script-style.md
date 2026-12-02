@@ -13,5 +13,10 @@ opening and a one-line bridge to the next; dense slides get a short "where to lo
 1–2 sentences; give the reason behind a choice (e.g. why init from MOT20 = domain gap; why augmentation off at epoch
 15). Slide text: clean, centred body, short titles, no raw jargon without a one-line gloss.
 
+Q&A prep (2026-12-02): go slide by slide, wait for the user's OK before the next; for each slide list the
+committee questions a reader would raise from what is VISIBLE on it (each table row, number, chart line: "why turn
+aug off?", "why this lr?"), answers short and sayable, with the real reason from configs/docs, and flag traps
+(e.g. glare frames dropped from detector training vs "detector misses under glare").
+
 **Why:** user rewrote my first YOLOX paragraph into this style (2026-11-30) and asked me to apply it everywhere.
 **How to apply:** keep sentences that already work; rewrite only rambling or unexplained ones. Related: [[gap-analysis-video-evidence]]
