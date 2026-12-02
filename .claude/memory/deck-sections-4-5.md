@@ -29,7 +29,7 @@ clips.json; green = first ID in clip). AP50 chart kept with both lines (user pre
 boxes in results/, renderer scripts/37) once the user approves. Page totals in the team deck are inconsistent; final
 renumber pass needed.
 
-Style the user approved: orange eyebrow line + short title, body vertically centred, one visual + one say line, Vietnamese
+Style the user approved (eyebrow REMOVED 2026-12-01 at user request): one short title line "Ex-Sort …", body vertically centred, one visual + one say line, Vietnamese
 notes with a bridge to the next slide; scripts per [[defense-script-style]]. Facts: [[gap-analysis-video-evidence]],
 [[baselines-tuned-on-val]].
 Q&A facts: detector init = TrackTrack mot20 weight, code + hyper-params = ByteTrack MOT17 ablation (configs/yolox/README.md);
