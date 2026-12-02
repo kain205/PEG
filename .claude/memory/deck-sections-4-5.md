@@ -38,3 +38,10 @@ Q&A facts: detector init = TrackTrack mot20 weight, code + hyper-params = ByteTr
 (mask 7.9 ms, ReID 8.6, GMC 17.1, detector 34.3). Not deploy-ready: recall 83.9 %, one dataset, desktop GPU only.
 **Watch:** Tracking Setup must say baselines are tuned. Team PPTX slide 51 (Summary, section 6, not the user's) still had
 default-baseline deltas (+4.19 HOTA, +8.96 IDF1, 23 fewer IDSW, MOTA −0.11); tuned values are +3.51, +7.25, 46 fewer, −0.08.
+
+2026-12-03 (Q&A prep session): user's master deck is Canva (PDF export AIP491_G3.pdf, 51 pages). Section 5 rebuilt as an
+editable PPTX (native shapes, Roboto, scripts in notes) by scratchpad tools/build_sec5.py; decisions: slide 40 = "Ex-Sort
+Keeps IDs Longer" with DetA vs AssA only (62.76 vs 62.66 TrackTrack; 64.08 vs 59.84 Deep OC-SORT), title-only cards; no
+"without glare mask" on slides (Q&A only); AssPr not on slides, so the lamp slide no longer cites it; errors slide = bar +
+one glare line (guesses card dropped to Q&A). Detector AP50 chart: one line only (val without S4). User wants Q&A that is
+paranoid about what is visible on each slide; scripts general, deeper numbers only when asked.
